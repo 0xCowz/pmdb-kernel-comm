@@ -2,9 +2,7 @@
 km/um communication using mailbox
 
 This kernel driver is a good base for GH, made it for fun, it has an pmdb communication (physical memory data mailbox), which is pretty strong.
-Way less detectable than IOCTL, basic shared mem, socket, but it has to be enhanced to be perfect.
-
-- It has some actual stealth features included, feel free to enhance it.
+It has some actual stealth features included, feel free to enhance it.
 
 Note: It actually include read mem, get base addr, and your own funcs.
 
